@@ -285,3 +285,7 @@ Your ideas live in `data/ideas.db` — back that file up to keep them.
 - Dedupe via `X-Request-ID` prevents double-click/retry duplicates.
 - Wi-Fi credentials only in `wifi_credentials.h` (gitignored).
 - Logs never contain transcript text or audio — only sizes, ids, timings.
+
+---
+
+**About the author:** I'm Aarav, a 15-year-old developer, and this project is one of my self-taught experiments. Found a bug or have an idea? Open an issue â€” I'd love to hear it.
