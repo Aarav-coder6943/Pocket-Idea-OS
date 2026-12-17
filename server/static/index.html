@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0d1117" />
+  <title>Pocket Idea OS</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="dot" id="healthDot" title="server status"></span>
+      <h1>Pocket&nbsp;Idea&nbsp;OS</h1>
+    </div>
+    <input id="search" type="search" placeholder="Search ideas…" autocomplete="off" />
+    <nav class="filters" id="filters">
+      <button data-filter="all" class="active">Inbox</button>
+      <button data-filter="unprocessed">Unprocessed</button>
+      <button data-filter="archived">Archived</button>
+    </nav>
+  </header>
+
+  <main>
+    <div id="status" class="banner hidden"></div>
+    <div id="meta" class="meta"></div>
+    <section id="cards" class="cards" aria-live="polite"></section>
+    <div id="empty" class="empty hidden">
+      <p>No ideas here yet.</p>
+      <p class="hint">Hold the touch sensor on your device, speak, release.</p>
+    </div>
+  </main>
+
+  <template id="cardTpl">
+    <article class="card">
+      <div class="card-head">
+        <h2 class="title" data-role="title"></h2>
+        <span class="badge hidden" data-role="badge">archived</span>
+      </div>
+      <p class="transcript" data-role="transcript"></p>
+      <div class="tags" data-role="tags"></div>
+      <div class="editor hidden" data-role="editor">
+        <input type="text" class="e-title" maxlength="200" placeholder="Title" />
+        <textarea class="e-transcript" rows="5" maxlength="20000" placeholder="Transcript"></textarea>
+        <input type="text" class="e-tags" maxlength="200" placeholder="tags, comma, separated" />
+        <div class="editor-actions">
+          <button class="btn primary act-save">Save</button>
+          <button class="btn act-cancel">Cancel</button>
+        </div>
+      </div>
+      <footer class="card-foot">
+        <time data-role="time"></time>
+        <div class="actions">
+          <button class="btn act-retry hidden" title="Retry transcription">↻ STT</button>
+          <button class="btn act-edit">Edit</button>
+          <button class="btn act-archive">Archive</button>
+          <button class="btn danger act-delete">Delete</button>
+        </div>
+      </footer>
+    </article>
+  </template>
+
+  <script src="/app.js"></script>
+</body>
+</html>

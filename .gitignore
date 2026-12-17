@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Data (recordings + database)
+data/
+*.db
+*.db-wal
+*.db-shm
+
+# Credentials
+firmware/pocket_idea_os/wifi_credentials.h
+
+# OS / editor
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/

@@ -1,0 +1,14 @@
+# Pocket Idea OS — server dependencies (Python 3.10 – 3.12)
+# Install:  pip install -r requirements.txt
+fastapi==0.151.0
+uvicorn==0.54.0
+faster-whisper==1.2.1
+# GPU note (Windows): faster-whisper needs CUDA 12 + cuDNN 9 DLLs for GPU.
+# If GPU libs are missing the app FALLS BACK TO CPU automatically — no action needed.
+# For GPU: install libs once with:
+#   pip install nvidia-cublas-cu12 nvidia-cudnn-cu12==9.*
+# then add these to PATH (PowerShell, run each time or set as user env var):
+#   $env:PATH += ";$env:LOCALAPPDATA\Packages\PythonSoftwareFoundation.Python.*\LocalCache\local-packages\*\nvidia\cublas\bin"
+# Simpler GPU option: download Purfview "libs" zip from
+#   https://github.com/Purfview/whisper-standalone-win/releases/tag/libs
+# and put those .dll files in a folder that is on your PATH.
