@@ -67,6 +67,17 @@ Power: USB only. Do NOT connect external power while USB is attached.
 
 ---
 
+## Wiring diagram
+
+```mermaid
+graph LR
+    M["I2S microphone<br/>BCLK GPIO 6 / WS GPIO 7 / SD GPIO 3"] --> C["ESP32-C3 Super Mini<br/>Pocket Idea OS V1"]
+    T["Touch sensor<br/>GPIO 1"] --> C
+    C --> O["OLED<br/>SDA GPIO 4 / SCK GPIO 5"]
+    C <-->|"Wi-Fi (device joins laptop network)"| S["Laptop server"]
+    C -. "own access point" .-> P["Phone browser<br/>review & playback"]
+```
+
 ## Install — laptop (once)
 
 Open **PowerShell**:
