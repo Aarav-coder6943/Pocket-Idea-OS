@@ -1,4 +1,4 @@
-# Pocket Idea OS — V1
+# Pocket Idea OS
 
 Hold the touch sensor → speak → release. Audio uploads over Wi-Fi to your
 laptop, transcribes **locally** (offline Whisper), and appears in a dark,
